@@ -5,9 +5,11 @@ As your bot grows, you may think it is annoying to construct all of your command
 ```cpp
 #ifndef INTEXISTYS_BOT_COMMAND_REGISTER_H
 #define INTEXISTYS_BOT_COMMAND_REGISTER_H
+
 /* include your commands here */
+
 #include "Commands/Administration/CommandBan.h"
-#include "Commands/Administration/CommandKic\k.h"
+#include "Commands/Administration/CommandKick.h"
 
 #include "Commands/CommandHandler.h"
 

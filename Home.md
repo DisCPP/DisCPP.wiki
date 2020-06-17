@@ -15,3 +15,6 @@
 * git clone this repository (https://github.com/DisCPP/DisCPP/)
 * cd into this repository
 * enjoy!
+
+# Guide 
+[Basic Ping Bot](https://github.com/DisCPP/DisCPP/wiki/Creating-a-simple-ping-bot)

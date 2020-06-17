@@ -1,6 +1,6 @@
 # Getting started
 
-## Windows
+### Windows
 * Install [git bash](https://gitforwindows.org/)
 * git clone [vcpkg](https://github.com/Microsoft/vcpkg)
 * Install depends ```vcpkg install --triplet:x64-windows rapidjson ixwebsocket openssl cpr```
@@ -8,7 +8,7 @@
 * cd into this repository
 * enjoy!
 
-## Linux
+### Linux
 * Install git using your package manager
 * git clone [vcpkg](https://github.com/Microsoft/vcpkg)
 * Install depends ```vcpkg install --triplet:x64-windows rapidjson ixwebsocket openssl cpr

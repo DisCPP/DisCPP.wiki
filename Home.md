@@ -18,3 +18,4 @@
 
 # Guide 
 [Basic Ping Bot](https://github.com/DisCPP/DisCPP/wiki/Creating-a-simple-ping-bot)
+[Preconditions](https://github.com/DisCPP/DisCPP/wiki/Using-preconditions)

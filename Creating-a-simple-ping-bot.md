@@ -1,11 +1,18 @@
 # Creating your first bot
-* Create a git repository for your bot (optional)
 * Add DisCPP as a submodule using ```git submodule add https://www.github.com/DisCPP/DisCPP thirdparty/discpp```
+* Create a folder in your projects root named `thirdparty`
+* Clone DisCPP in `thirdparty`
+    * `git clone https://github.com/DisCPP/DisCPP.git`
+    * Update submodules:
+        * `cd DisCPP`
+        * `git submodule update --init --recursive`
 * Create a CMakeLists.txt file in your project folder
 ```cmake
 cmake_minimum_required (VERSION 3.6)
 
 project(bot_example)
+
+add_submodule(thirdparty/DisCPP)
 
 add_executable(bot_example main.cpp)
 target_include_directories(bot_example PUBLIC include)

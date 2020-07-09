@@ -8,7 +8,8 @@
     * Save the directory that was given (Ex. `C:/vcpkg/scripts/buildsystems/vcpkg.cmake`).
 4. Clone this repository.
     * `git clone https://github.com/DisCPP/DisCPP.git`
-    * `git submodule update --init`
+    * `cd DisCPP`
+    * `git submodule update --init --recursive`
 5. Open the CMake project in Visual Studio.
     * On the welcome screen under the create a project or open project buttons, click `Continue without code`
     * Open the CMakeLists.txt by `File > Open > Cmake`
@@ -28,7 +29,8 @@
     * Save the file path that was given (Ex. `~/vcpkg/scripts/buildsystems/vcpkg.cmake`).
 4. Clone this repository.
     * `git clone https://github.com/DisCPP/DisCPP.git`
-    * `git submodule update --init`
+    * `cd DisCPP`
+    * `git submodule update --init --recursive`
 5. In your IDE yo need to set your CMake toolchain. If you cant, you'll have to set the CMake flag `CMAKE_TOOLCHAIN_FILE` example: `-DCMAKE_TOOLCHAIN_FILE=~/vcpkg/scripts/buildsystems/vcpkg.cmake`
 
 # Guide 

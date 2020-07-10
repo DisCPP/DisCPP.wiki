@@ -12,7 +12,7 @@ cmake_minimum_required (VERSION 3.6)
 
 project(bot_example)
 
-add_submodule(thirdparty/DisCPP)
+add_subdirectory(thirdparty/DisCPP)
 
 add_executable(bot_example main.cpp)
 target_include_directories(bot_example PUBLIC include)

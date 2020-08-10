@@ -7,18 +7,18 @@
 ```cmake
 cmake_minimum_required (VERSION 3.6)
 
-project(bot_example)
+project("DisC++ Simple Bot")
 
 add_subdirectory(thirdparty/DisCPP)
 
-add_executable(bot_example main.cpp)
-target_include_directories(bot_example PUBLIC include)
+add_executable(main src/main.cpp)
+target_include_directories(main PUBLIC include)
 
 file(GLOB_RECURSE source_list *.cpp)
-target_sources(bot_example PRIVATE ${source_list})
-target_link_libraries(bot_example PUBLIC discpp)
+target_sources(main PRIVATE ${source_list})
+target_link_libraries(main PUBLIC discpp)
 
-set_target_properties(bot_example PROPERTIES CXX_STANDARD 17 CXX_EXTENSIONS OFF)
+set_target_properties(main PROPERTIES CXX_STANDARD 17 CXX_EXTENSIONS OFF)
 ```
 * Create a folder named src with a file named main.cpp
 ```cpp

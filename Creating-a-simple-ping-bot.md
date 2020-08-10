@@ -30,17 +30,9 @@ target_link_libraries(main PRIVATE discpp)
 #include <discpp/client.h>
 #include <discpp/context.h>
 #include <discpp/command_handler.h>
-
-// Events
-#include <discpp/event_handler.h>
-#include <discpp/events/ready_event.h>
 #include <discpp/client_config.h>
 
 int main(int argc, const char* argv[]) {
-	std::ifstream token_file("token.txt", std::ios::out);
-	std::string token;
-	std::getline(token_file, token);
-
 	discpp::ClientConfig* config = new discpp::ClientConfig({"!"});
 	discpp::Client bot{ token, config }; // Token, config
 
@@ -49,17 +41,6 @@ int main(int argc, const char* argv[]) {
 	discpp::Command("ping", "Quick example of a command", {}, [](discpp::Context ctx) {
 		ctx.Send("pong!");
 	}, {});
-
-	// New event system
-	discpp::EventHandler<discpp::ReadyEvent>::RegisterListener([&bot](discpp::ReadyEvent event) {
-		std::cout << "Ready!" << std::endl
-			<< "Logged in as: " << bot.client_user.username << "#" << bot.client_user.GetDiscriminator() << std::endl
-			<< "ID: " << bot.client_user.id << std::endl << "-----------------------------" << std::endl;
-
-		// Will show "Playing With Crashes!"
-		discpp::Presence activity("With Crashes!", discpp::Activity::ActivityType::GAME, "online");
-		bot.UpdatePresence(activity);
-	});
 
 	return bot.Run();
 }

@@ -34,7 +34,7 @@ target_link_libraries(main PRIVATE discpp)
 
 int main(int argc, const char* argv[]) {
 	discpp::ClientConfig* config = new discpp::ClientConfig({"!"});
-	discpp::Client bot{ token, config }; // Token, config
+	discpp::Client bot{ "token", config }; // Token, config
 
 	// I would recommend creating a class for the commands, you can check that in the examples folder
 	// But, you can still register a command like you did before

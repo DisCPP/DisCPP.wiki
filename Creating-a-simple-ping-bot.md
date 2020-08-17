@@ -21,6 +21,7 @@ target_sources(main PRIVATE ${source_list})
 
 target_link_libraries(main PRIVATE discpp)
 ```
+* Create an empty folder named include
 * Create a folder named src with a file named main.cpp
 ```cpp
 /*

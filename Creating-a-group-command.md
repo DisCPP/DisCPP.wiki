@@ -34,7 +34,8 @@ public:
     virtual void CommandBody(discpp::Context ctx) override;
 };
 
-#endif```
+#endif
+```
 
 Next we will create our source file for this new command
 

@@ -1,4 +1,3 @@
-# Registering an Event Listener
 Registering an event listener is pretty simple. Here's the syntax:
 ```cpp
 #include <discpp/events/EVENT_HEADER.h>

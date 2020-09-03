@@ -1,3 +1,5 @@
+**Note: Only available on [command-system](https://github.com/DisCPP/DisCPP/tree/command-system) branch**
+
 # Why use a group command over normal commands?
 Group commands are useful when you have a command that takes multiple arguments to run. For instance, a good usage of a group command would be for something like `base64` in which you need to include both `encode` and `decode` as required arguments. Group commands allow you to automatically parse arguments instead of manually parsing with `ctx.arguments`, they also allow for multiple functionalities in a given command.
 

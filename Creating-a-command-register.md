@@ -1,4 +1,3 @@
-# Using a command register
 As your bot grows, you may think it is annoying to construct all of your commands in the main function, luckily we have a solution to this problem called a command register.
 
 * Create a new header file called command_register.h 
